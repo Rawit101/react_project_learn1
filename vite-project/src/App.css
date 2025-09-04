@@ -1,4 +1,4 @@
-input[type="text"] {
+/* input[type="text"] {
   padding: 15px 10px;
 }
 
@@ -17,4 +17,22 @@ input[type="text"]::placeholder {
   position: relative;
   bottom: 200px;
 
+} */
+
+.pet-img {
+  border-radius: 100%;
+  object-fit: cover;
+}
+
+.pet-title {
+  text-align: center;
+  font-size: 5rem;
+}
+
+.pet-info {
+  text-align: center;
+  font-size: 2rem;
+  position: relative;
+  bottom: 400px;
+  left: 500px;
 }
